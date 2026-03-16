@@ -1,5 +1,5 @@
 const randomNumOfLen = length => {
-     return Math.floor(Math.random() * (length + 1));
+     return Math.floor(Math.random() * length);
 }
 
 const getRandomFutureDate = daysAhead => {
@@ -9,9 +9,17 @@ const getRandomFutureDate = daysAhead => {
     return new Date(randomTime).toLocaleDateString();
 }
 
+const getRandomPerson = () => {
+    const people = ["Mother", "Father", "Brother", "Grandmother", "Grandmother", "Aunt", "Uncle", "Cousin", "Niece", "Nephew", "Partner", "Friend"]
+    const person = people[randomNumOfLen(people.length)]
+    return person
+}
+
+
 
 
 console.log(getRandomFutureDate(3));
+console.log(getRandomPerson());
 
 
 
